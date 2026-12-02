@@ -357,6 +357,23 @@
       .chart{height:320px;overflow-x:auto;overflow-y:hidden}
     }
   
+
+    /* Hide the 4 fallback radio controls in every rendering mode.
+       Keep them in the DOM so their labels still work without JavaScript. */
+    input.nojs-radio {
+      position: absolute !important;
+      width: 1px !important;
+      height: 1px !important;
+      min-width: 0 !important;
+      min-height: 0 !important;
+      padding: 0 !important;
+      border: 0 !important;
+      margin: 0 !important;
+      opacity: 0 !important;
+      overflow: hidden !important;
+      clip-path: inset(50%) !important;
+      pointer-events: none !important;
+    }
     /* Mobile horizontal navigation: the page stays within the screen;
        tables and player chart scroll independently with a clear swipe/arrow UI. */
     .section, #players #playerDetail, .player-grid, .player-grid > div,
