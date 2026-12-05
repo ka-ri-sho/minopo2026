@@ -449,6 +449,86 @@
     .analysis-disclaimer{margin:12px 0 0;font-size:11px;color:#64748b;line-height:1.6}
     @media (max-width:759px){.analysis-card{padding:15px;margin-top:8px}.analysis-title{font-size:19px}.analysis-intro{font-size:14px}.analysis-metric-value{font-size:15px}}
     @media (min-width:760px){.analysis-metrics{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+    /* Interactive statistical lab: responsive SVG, accessible mobile controls. */
+    #stats{min-width:0;max-width:100%}
+    #stats .card{max-width:100%;box-shadow:0 8px 22px rgba(20,40,70,.07)}
+    #stats .stats-hero{background:linear-gradient(115deg,#14233e,#243e64);color:#fff;padding:22px 24px;border:0}
+    .stats-heading-top,.stats-panel-head{display:flex;justify-content:space-between;align-items:start;gap:12px}
+    .stats-hero h2{margin:5px 0 9px;font-size:23px;line-height:1.3}
+    .stats-hero p{font-size:14px;line-height:1.75;margin:0;max-width:820px;color:#e4edff}
+    .stats-kicker{font-size:11px;font-weight:900;letter-spacing:.10em;color:#3c75b7}
+    .stats-hero .stats-kicker{color:#99caff}
+    .demo-pill{flex:0 0 auto;border:1px solid #86b7fd;background:rgba(255,255,255,.12);border-radius:999px;font-size:11px;padding:5px 9px}
+    #stats .stats-panel{padding:20px;margin:13px 0}
+    #stats .stats-panel h2{margin:3px 0 13px;font-size:20px}
+    .stats-status{background:#eff6ff;color:#275b93;border-radius:30px;font-size:11px;font-weight:800;padding:6px 10px;white-space:nowrap}
+    .stats-controls-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+    .stats-focus-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+    .stats-control{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:800;color:#526078;min-width:0}
+    .stats-control>span{display:flex;align-items:center;gap:6px}
+    .stats-control select{width:100%;min-width:0;min-height:44px;border-color:#d9e4f0;font-size:14px;padding:9px 12px}
+    .stats-plot-wrap{margin:16px 0 6px;position:relative;width:100%;min-width:0;background:#fbfdff;border:1px solid #e5edf6;border-radius:14px;overflow:hidden}
+    .stats-plot{width:100%;min-width:0;padding:3px 0;min-height:360px;}
+    .stats-plot svg{display:block;width:100%;height:auto;touch-action:pan-y;overflow:visible}
+    .stats-plot .stat-dot{cursor:pointer;transition:opacity .15s ease;outline:none}
+    .stats-plot .stat-dot:focus-visible{stroke:#111827;stroke-width:4}
+    .stats-tooltip{position:absolute;z-index:3;max-width:200px;pointer-events:none;background:#172033;color:#fff;border-radius:10px;padding:8px 11px;font-size:12px;line-height:1.55;box-shadow:0 8px 20px #14234433;display:none}
+    .stats-map-legend{display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:11px;color:#637083;margin:2px 3px 10px}
+    .mini-dot{display:inline-block;vertical-align:middle;height:10px;width:10px;border-radius:50%;margin-right:2px}
+    .focus-dot{background:#0b84ff}.rival-dot{background:#f49b37}.other-dot{background:#9dacc0}
+    .stats-insight{background:#f3f8ff;border:1px solid #cfe2f9;border-radius:14px;padding:15px;font-size:13px;line-height:1.75}
+    .stats-insight h3{margin:0;font-size:16px;color:#173d68}
+    .stats-insight .insight-main{margin:5px 0 6px}
+    .insight-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
+    .insight-chip{background:#fff;border:1px solid #dfe9f8;padding:9px 11px;border-radius:11px}
+    .insight-chip strong{font-size:15px;display:block;overflow-wrap:anywhere}
+    .insight-chip small{font-size:11px;color:#607184}
+    .stats-footnote{font-size:11px;color:#69788e;line-height:1.75;margin:10px 0 0}
+    .stats-comparison{overflow-x:auto;min-width:0}
+    .stats-comparison-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+    .stats-person{background:#f7faff;border:1px solid #e0e8f1;padding:15px;border-radius:14px;min-width:0}
+    .stats-person h3{font-size:17px;margin:0 0 3px}
+    .stats-person .stats-person-title{display:flex;justify-content:space-between;gap:7px;align-items:center;margin-bottom:10px}
+    .stats-person .stats-person-detail{font-size:12px;color:#687385}
+    .stats-person table{min-width:0;width:100%;table-layout:fixed}
+    .stats-person td{font-size:12px;padding:7px 0;white-space:normal}
+    .stats-person td:first-child{width:49%;text-align:left;color:#617188}
+    .stats-person td:last-child{text-align:right;font-weight:800}
+    .stats-small-title{margin:17px 0 8px;font-size:15px}
+    .stats-compare-chart{background:#fff;border:1px solid #e4ebf5;border-radius:14px;padding:10px;min-height:250px;overflow:hidden}
+    .stats-compare-chart svg{width:100%;height:auto;display:block}
+    .stats-compare-chart .legend-row{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;font-weight:800;margin:4px 0 0}
+    .stats-rank-controls{grid-template-columns:minmax(180px,300px) 1fr;margin-bottom:12px;align-items:end}
+    .stats-rank-note{font-size:12px;color:#64748b;line-height:1.6;padding-bottom:10px}
+    .stat-player-link{background:transparent;border:0;padding:4px 2px;color:#0b65bf;font-size:14px;font-weight:900;cursor:pointer;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;white-space:nowrap}
+    #statsRankTable{min-width:580px}
+    #statsRankTable td{font-size:13px}
+    .stats-open-profile{background:#e6f2ff;border:1px solid #b8d6fa;border-radius:9px;padding:7px 10px;font-size:12px;color:#13518d;font-weight:800;cursor:pointer}
+    .analysis-relative{background:#f7f9fd;border:1px solid #e5edf5;border-radius:12px;padding:10px 12px;font-size:12px;color:#536780;line-height:1.65;margin-top:10px}
+    .analysis-go-stats{background:#e8f4ff;border:1px solid #c4ddfc;border-radius:10px;color:#185ca6;padding:10px 13px;font-weight:900;font-size:13px;cursor:pointer;margin-top:12px}
+    @media(max-width:759px){
+      .stats-compare-chart{overflow-x:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+      .stats-compare-chart svg{min-width:650px;max-width:none}
+      #stats .stats-hero{padding:17px}
+      #stats .stats-hero h2{font-size:19px}
+      #stats .stats-panel{padding:13px;margin:10px 0}
+      #stats .stats-panel h2{font-size:17px}
+      .stats-controls-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+      .stats-controls-grid .stats-control:nth-child(3){grid-column:1/-1}
+      .stats-focus-grid{grid-template-columns:1fr}
+      .stats-plot{min-height:330px}
+      .stats-insight{padding:12px}
+      .insight-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .stats-comparison-grid{gap:7px}
+      .stats-person{padding:10px}
+      .stats-person h3{font-size:14px}
+      .stats-person td{font-size:11px}
+      .stats-rank-controls{grid-template-columns:1fr}
+      .stats-hero p{font-size:13px}
+    }
+    @media(max-width:355px){.stats-controls-grid{grid-template-columns:1fr}.stats-controls-grid .stats-control:nth-child(3){grid-column:auto}}
+
   </style>
 </head>
 <body>
@@ -457,8 +537,8 @@
 .fallback-tabs label{padding:10px 14px;border-radius:999px;background:#e8edf5;white-space:nowrap;font-weight:800;cursor:pointer;flex:0 0 auto}
 .nojs-radio{position:absolute!important;opacity:0;width:1px;height:1px;pointer-events:none}
 .section{display:none!important}
-#nojs-overall:checked ~ #overall,#nojs-monthly:checked ~ #monthly,#nojs-players:checked ~ #players,#nojs-top8:checked ~ #top8{display:block!important}
-#nojs-overall:checked ~ .fallback-tabs label[for="nojs-overall"],#nojs-monthly:checked ~ .fallback-tabs label[for="nojs-monthly"],#nojs-players:checked ~ .fallback-tabs label[for="nojs-players"],#nojs-top8:checked ~ .fallback-tabs label[for="nojs-top8"]{background:#172033;color:white}
+#nojs-overall:checked ~ #overall,#nojs-monthly:checked ~ #monthly,#nojs-players:checked ~ #players,#nojs-top8:checked ~ #top8,#nojs-stats:checked ~ #stats{display:block!important}
+#nojs-overall:checked ~ .fallback-tabs label[for="nojs-overall"],#nojs-monthly:checked ~ .fallback-tabs label[for="nojs-monthly"],#nojs-players:checked ~ .fallback-tabs label[for="nojs-players"],#nojs-top8:checked ~ .fallback-tabs label[for="nojs-top8"],#nojs-stats:checked ~ .fallback-tabs label[for="nojs-stats"]{background:#172033;color:white}
 #players .mobile-month-list{display:grid;gap:8px}#players .table-wrap.player-month-table{display:none}
 .chart{overflow-x:auto!important;overflow-y:hidden!important}
 </style></noscript>
@@ -466,7 +546,7 @@
   <div class="head-inner">
     <div class="title">
       <h1>🏆 みのぽ 2026 リーグ成績</h1>
-      <p>閲覧専用ランキングビュー・成績プロフィール試作</p>
+      <p>閲覧専用ランキングビュー・個人成績＆統計マップ試作</p>
     </div>
     <div class="pill" id="latestPill">最新：2026年11月</div>
   </div>
@@ -480,12 +560,14 @@
   <input type="radio" class="nojs-radio" name="fallback-tabs" id="nojs-monthly">
   <input type="radio" class="nojs-radio" name="fallback-tabs" id="nojs-players">
   <input type="radio" class="nojs-radio" name="fallback-tabs" id="nojs-top8">
-  <nav class="fallback-tabs" style="display:none" aria-label="画面切り替え（JavaScriptなし）"><label for="nojs-overall">年間ランキング</label><label for="nojs-monthly">月別ランキング</label><label for="nojs-players">プレイヤー</label><label for="nojs-top8">TOP8</label></nav>
+  <input type="radio" class="nojs-radio" name="fallback-tabs" id="nojs-stats">
+  <nav class="fallback-tabs" style="display:none" aria-label="画面切り替え（JavaScriptなし）"><label for="nojs-overall">年間ランキング</label><label for="nojs-monthly">月別ランキング</label><label for="nojs-players">プレイヤー</label><label for="nojs-top8">TOP8</label><label for="nojs-stats">統計分析</label></nav>
   <nav class="tabs" aria-label="画面切り替え">
     <button class="tab active" data-tab="overall">年間ランキング</button>
     <button class="tab" data-tab="monthly">月別ランキング</button>
     <button class="tab" data-tab="players">プレイヤー</button>
     <button class="tab" data-tab="top8">TOP8</button>
+    <button class="tab" data-tab="stats">統計分析 <span aria-hidden="true">↗</span></button>
   </nav>
 
   <section class="section active" id="overall">
@@ -524,6 +606,52 @@
       <div class="card"><div class="metric-label">TOP8</div><div class="metric-value">7回</div><div class="metric-sub">TOP8率 77.8%</div></div>
     </div><h2>月別成績</h2><div class="mobile-month-list"><div class="month-card"><div class="month-card-head"><div class="month-title">3月</div><div><span class="rank-badge rank-1">1</span></div></div><div class="month-stats"><div><div class="month-stat-label">差枚数</div><div class="month-stat-value pos">+6,698</div></div><div><div class="month-stat-label">残チップ</div><div class="month-stat-value">7,298</div></div><div><div class="month-stat-label">TOP8</div><div class="month-stat-value">○</div></div></div></div><div class="month-card"><div class="month-card-head"><div class="month-title">4月</div><div><span class="rank-badge rank-3">3</span></div></div><div class="month-stats"><div><div class="month-stat-label">差枚数</div><div class="month-stat-value pos">+1,773</div></div><div><div class="month-stat-label">残チップ</div><div class="month-stat-value">2,433</div></div><div><div class="month-stat-label">TOP8</div><div class="month-stat-value">○</div></div></div></div><div class="month-card"><div class="month-card-head"><div class="month-title">5月</div><div><span class="rank-badge ">17</span></div></div><div class="month-stats"><div><div class="month-stat-label">差枚数</div><div class="month-stat-value neg">-332</div></div><div><div class="month-stat-label">残チップ</div><div class="month-stat-value">870</div></div><div><div class="month-stat-label">TOP8</div><div class="month-stat-value">-</div></div></div></div><div class="month-card"><div class="month-card-head"><div class="month-title">6月</div><div><span class="rank-badge ">7</span></div></div><div class="month-stats"><div><div class="month-stat-label">差枚数</div><div class="month-stat-value pos">+617</div></div><div><div class="month-stat-label">残チップ</div><div class="month-stat-value">1,217</div></div><div><div class="month-stat-label">TOP8</div><div class="month-stat-value">○</div></div></div></div><div class="month-card"><div class="month-card-head"><div class="month-title">7月</div><div><span class="rank-badge rank-3">3</span></div></div><div class="month-stats"><div><div class="month-stat-label">差枚数</div><div class="month-stat-value pos">+2,120</div></div><div><div class="month-stat-label">残チップ</div><div class="month-stat-value">2,720</div></div><div><div class="month-stat-label">TOP8</div><div class="month-stat-value">○</div></div></div></div><div class="month-card"><div class="month-card-head"><div class="month-title">8月</div><div><span class="rank-badge rank-3">3</span></div></div><div class="month-stats"><div><div class="month-stat-label">差枚数</div><div class="month-stat-value pos">+1,472</div></div><div><div class="month-stat-label">残チップ</div><div class="month-stat-value">2,072</div></div><div><div class="month-stat-label">TOP8</div><div class="month-stat-value">○</div></div></div></div><div class="month-card"><div class="month-card-head"><div class="month-title">9月</div><div><span class="rank-badge ">5</span></div></div><div class="month-stats"><div><div class="month-stat-label">差枚数</div><div class="month-stat-value pos">+1,452</div></div><div><div class="month-stat-label">残チップ</div><div class="month-stat-value">2,052</div></div><div><div class="month-stat-label">TOP8</div><div class="month-stat-value">○</div></div></div></div><div class="month-card"><div class="month-card-head"><div class="month-title">10月</div><div><span class="rank-badge ">16</span></div></div><div class="month-stats"><div><div class="month-stat-label">差枚数</div><div class="month-stat-value neg">-516</div></div><div><div class="month-stat-label">残チップ</div><div class="month-stat-value">1,284</div></div><div><div class="month-stat-label">TOP8</div><div class="month-stat-value">-</div></div></div></div><div class="month-card"><div class="month-card-head"><div class="month-title">11月</div><div><span class="rank-badge rank-2">2</span></div></div><div class="month-stats"><div><div class="month-stat-label">差枚数</div><div class="month-stat-value pos">+2,177</div></div><div><div class="month-stat-label">残チップ</div><div class="month-stat-value">未記録</div></div><div><div class="month-stat-label">TOP8</div><div class="month-stat-value">○</div></div></div></div></div><div class="table-wrap player-month-table"><table><thead><tr><th>年月</th><th>順位</th><th>差枚数</th><th>残チップ</th><th>TOP8</th></tr></thead><tbody><tr><td>2026年3月</td><td><span class="rank-badge rank-1">1</span></td><td class="pos">+6,698</td><td>7,298</td><td>○</td></tr><tr><td>2026年4月</td><td><span class="rank-badge rank-3">3</span></td><td class="pos">+1,773</td><td>2,433</td><td>○</td></tr><tr><td>2026年5月</td><td><span class="rank-badge ">17</span></td><td class="neg">-332</td><td>870</td><td></td></tr><tr><td>2026年6月</td><td><span class="rank-badge ">7</span></td><td class="pos">+617</td><td>1,217</td><td>○</td></tr><tr><td>2026年7月</td><td><span class="rank-badge rank-3">3</span></td><td class="pos">+2,120</td><td>2,720</td><td>○</td></tr><tr><td>2026年8月</td><td><span class="rank-badge rank-3">3</span></td><td class="pos">+1,472</td><td>2,072</td><td>○</td></tr><tr><td>2026年9月</td><td><span class="rank-badge ">5</span></td><td class="pos">+1,452</td><td>2,052</td><td>○</td></tr><tr><td>2026年10月</td><td><span class="rank-badge ">16</span></td><td class="neg">-516</td><td>1,284</td><td></td></tr><tr><td>2026年11月</td><td><span class="rank-badge rank-2">2</span></td><td class="pos">+2,177</td><td>未記録</td><td>○</td></tr></tbody></table></div></div>
     <div><h2>累積推移</h2><div class="chart"><svg class="player-line-chart" viewBox="0 0 810 320" width="810" height="100%" role="img" aria-label="累積差枚数推移"><line x1="30" x2="780" y1="241.3" y2="241.3" stroke="#d7dee8" stroke-width="2" stroke-dasharray="5 5"></line><polyline points="30.0,185.3 123.8,170.4 217.5,173.2 311.2,168.1 405.0,150.3 498.8,138.0 592.5,125.9 686.2,130.2 780.0,112.0" fill="none" stroke="#0b84ff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"></polyline><text x="30.0" y="300" text-anchor="middle" font-size="19" font-weight="800" fill="#5d6878">3月</text><circle cx="30.0" cy="185.3" r="6" fill="#0b84ff"></circle><text x="30.0" y="166.3" text-anchor="middle" dominant-baseline="middle" font-size="18" font-weight="900" fill="#111827">+6,698</text><text x="123.8" y="300" text-anchor="middle" font-size="19" font-weight="800" fill="#5d6878">4月</text><circle cx="123.8" cy="170.4" r="6" fill="#0b84ff"></circle><text x="123.8" y="151.4" text-anchor="middle" dominant-baseline="middle" font-size="18" font-weight="900" fill="#111827">+8,471</text><text x="217.5" y="300" text-anchor="middle" font-size="19" font-weight="800" fill="#5d6878">5月</text><circle cx="217.5" cy="173.2" r="6" fill="#0b84ff"></circle><text x="217.5" y="154.2" text-anchor="middle" dominant-baseline="middle" font-size="18" font-weight="900" fill="#111827">+8,139</text><text x="311.2" y="300" text-anchor="middle" font-size="19" font-weight="800" fill="#5d6878">6月</text><circle cx="311.2" cy="168.1" r="6" fill="#0b84ff"></circle><text x="311.2" y="149.1" text-anchor="middle" dominant-baseline="middle" font-size="18" font-weight="900" fill="#111827">+8,756</text><text x="405.0" y="300" text-anchor="middle" font-size="19" font-weight="800" fill="#5d6878">7月</text><circle cx="405.0" cy="150.3" r="6" fill="#0b84ff"></circle><text x="405.0" y="131.3" text-anchor="middle" dominant-baseline="middle" font-size="18" font-weight="900" fill="#111827">+10,876</text><text x="498.8" y="300" text-anchor="middle" font-size="19" font-weight="800" fill="#5d6878">8月</text><circle cx="498.8" cy="138.0" r="6" fill="#0b84ff"></circle><text x="498.8" y="119.0" text-anchor="middle" dominant-baseline="middle" font-size="18" font-weight="900" fill="#111827">+12,348</text><text x="592.5" y="300" text-anchor="middle" font-size="19" font-weight="800" fill="#5d6878">9月</text><circle cx="592.5" cy="125.9" r="6" fill="#0b84ff"></circle><text x="592.5" y="106.9" text-anchor="middle" dominant-baseline="middle" font-size="18" font-weight="900" fill="#111827">+13,800</text><text x="686.2" y="300" text-anchor="middle" font-size="19" font-weight="800" fill="#5d6878">10月</text><circle cx="686.2" cy="130.2" r="6" fill="#0b84ff"></circle><text x="686.2" y="111.2" text-anchor="middle" dominant-baseline="middle" font-size="18" font-weight="900" fill="#111827">+13,284</text><text x="780.0" y="300" text-anchor="middle" font-size="19" font-weight="800" fill="#5d6878">11月</text><circle cx="780.0" cy="112.0" r="6" fill="#0b84ff"></circle><text x="780.0" y="93.0" text-anchor="middle" dominant-baseline="middle" font-size="18" font-weight="900" fill="#111827">+15,461</text></svg></div><div class="note">未参加月は累積差枚数を据え置きで表示しています。</div></div></div></div>
+  </section>
+
+
+  <section class="section" id="stats" aria-label="統計分析">
+    <div class="stats-hero card">
+      <div class="stats-heading-top"><div><div class="stats-kicker">STATISTICS LAB · 2026</div><h2>みんなの成績を、見比べてみよう。</h2></div><span class="demo-pill">試作版</span></div>
+      <p>1つの点が1人のプレイヤー。平均差枚数と、毎回の成績のばらつきをマッピング。気になる人を選ぶと、その人の位置が分かります。</p>
+    </div>
+
+    <div class="stats-panel card">
+      <div class="stats-panel-head"><div><span class="stats-kicker">01 / DISCOVER</span><h2>成績タイプ分析マップ</h2></div><span class="stats-status" id="statsCount">集計中…</span></div>
+      <div class="stats-controls-grid">
+        <label class="stats-control"><span>横軸</span><select id="statX"><option value="sd">標準偏差（ばらつき）</option><option value="avg">平均差枚数</option><option value="median">中央値</option><option value="top8Rate">TOP8率</option><option value="plusRate">プラス率</option><option value="total">累積差枚数</option><option value="games">参加回数</option></select></label>
+        <label class="stats-control"><span>縦軸</span><select id="statY"><option value="avg">平均差枚数</option><option value="median">中央値</option><option value="sd">標準偏差（ばらつき）</option><option value="top8Rate">TOP8率</option><option value="plusRate">プラス率</option><option value="total">累積差枚数</option><option value="games">参加回数</option></select></label>
+        <label class="stats-control"><span>最低参加回数</span><select id="statMin"><option value="1">全員（1回以上）</option><option value="2">2回以上</option><option value="3" selected>3回以上</option><option value="5">5回以上</option><option value="7">7回以上</option></select></label>
+      </div>
+      <div class="stats-focus-grid">
+        <label class="stats-control"><span><i class="mini-dot focus-dot"></i> 注目プレイヤー</span><select id="statFocus" aria-label="注目プレイヤーを選択"></select></label>
+        <label class="stats-control"><span><i class="mini-dot rival-dot"></i> 比較したいプレイヤー</span><select id="statRival" aria-label="比較プレイヤーを選択"></select></label>
+      </div>
+      <div class="stats-plot-wrap" id="statsPlotWrap">
+        <div class="stats-plot" id="statsScatter" role="region" aria-label="プレイヤー成績の散布図"><p class="muted" style="padding:20px">この分析マップはブラウザで操作できます。GitHub Pagesの試作版URLから開いてください。</p></div>
+        <div class="stats-tooltip" id="statsTooltip" aria-hidden="true"></div>
+      </div>
+      <div class="stats-map-legend"><span><i class="mini-dot focus-dot"></i>注目</span><span><i class="mini-dot rival-dot"></i>比較相手</span><span><i class="mini-dot other-dot"></i>その他</span><span>● 点をタップして選択</span></div>
+      <div class="stats-insight" id="statsInsight">プレイヤーを選択すると、ここに分析結果を表示します。</div>
+      <p class="stats-footnote" id="statsScatterNote">※標準偏差は参加1回では算出できないため、標準偏差を使うマップには表示されません。データが少ない人の位置は参考値です。</p>
+    </div>
+
+    <div class="stats-panel card">
+      <div class="stats-panel-head"><div><span class="stats-kicker">02 / COMPARE</span><h2>2人の成績を比べる</h2></div></div>
+      <div id="statsCompare" class="stats-comparison">上のプルダウンで2人を選択してください。</div>
+      <h3 class="stats-small-title">累積差枚数の推移</h3>
+      <div id="statsCompareChart" class="stats-compare-chart"></div>
+      <p class="stats-footnote">未参加月は累積差枚数を据え置いています。順位・差枚数から分かる範囲の比較であり、プレイ技術や将来の期待値の判定ではありません。</p>
+    </div>
+
+    <div class="stats-panel card">
+      <div class="stats-panel-head"><div><span class="stats-kicker">03 / RANKING</span><h2>統計ランキング</h2></div></div>
+      <div class="stats-controls-grid stats-rank-controls">
+        <label class="stats-control"><span>並べ替える指標</span><select id="statRankMetric"><option value="avg">平均差枚数</option><option value="median">中央値</option><option value="top8Rate">TOP8率</option><option value="plusRate">プラス率</option><option value="sd">標準偏差（ばらつき）</option><option value="total">累積差枚数</option><option value="games">参加回数</option></select></label>
+        <div class="stats-rank-note">マップ上部の「最低参加回数」の設定をランキングにも適用します。</div>
+      </div>
+      <div class="table-wrap"><table id="statsRankTable"><thead><tr><th>順位</th><th>プレイヤー</th><th>成績</th><th>参加</th><th>平均との差枚数</th></tr></thead><tbody></tbody></table></div>
+      <p class="stats-footnote">※「標準偏差が大きい」は優劣ではなく、成績の振れ幅が大きいことを表します。平均差枚数は過去の実績で、真の期待値ではありません。</p>
+    </div>
   </section>
 
   <section class="section" id="top8">
@@ -722,7 +850,8 @@ function lineChart(series){
 // the user's in-app browser does not pass swipe gestures through to tables/SVG.
 function ensureHorizontalControls(){
   const scrollAreas = [...document.querySelectorAll('.table-wrap'),
-                       ...document.querySelectorAll('#players .chart')];
+                       ...document.querySelectorAll('#players .chart'),
+                       ...document.querySelectorAll('#statsCompareChart')];
   for(const area of scrollAreas){
     if(area.closest('.player-month-table') && window.innerWidth < 760) continue;
     let bar = area.previousElementSibling;
@@ -924,12 +1053,20 @@ function playerAnalysisHtml(p){
     ['TOP8入り',`${p.top8}回`],
     ['注目ポイント',a.biggest.diff>0?`${signed(a.biggest.diff)}枚のプラス`:'これからの記録']
   ];
+  const similar=players.map(q=>({player:q.player,games:q.games,sd:analyzePlayer(q).sd}))
+    .filter(q=>q.games>=4&&q.sd!==null).sort((x,y)=>x.sd-y.sd);
+  const midSd=similar[Math.floor(similar.length/2)]?.sd;
+  const sdRelation=a.n>=4 && Number.isFinite(midSd) ?
+     (a.sd>midSd*1.20?'全体の中では変動が大きめ':a.sd<midSd*.80?'全体の中では変動が小さめ':'全体の中央値に近い') : '';
+  const relativeHtml=sdRelation?`<div class="analysis-relative"><strong>リーグ内でのばらつき比較：</strong>${sdRelation}。参加4回以上${similar.length}名の標準偏差中央値は${fmt.format(Math.round(midSd))}枚です。ばらつきの大きさは実力の優劣を示しません。</div>`:'';
   return `<section class="analysis-card" aria-label="成績から見る特徴">
     <div class="analysis-eyebrow">✨ 成績から見る特徴 <span class="analysis-count">${p.games}回参加${p.games<4?'・まずは記録の紹介':''}</span></div>
     <h2 class="analysis-title">${a.title}</h2>
     <p class="analysis-intro">${a.intro}</p>
     ${a.extra?`<div class="analysis-highlight"><span aria-hidden="true">✦</span><div>${a.extra}</div></div>`:""}
     <div class="analysis-metrics">${metrics.map(([label,value])=>`<div class="analysis-metric"><div class="metric-label">${label}</div><div class="analysis-metric-value">${value}</div></div>`).join('')}</div>
+    ${relativeHtml}
+    <button class="analysis-go-stats" type="button" id="showOnStatsMap">📍 統計マップでこの人を見る →</button>
     <p class="analysis-disclaimer">※過去の順位・差枚数から見た特徴です。プレイスタイルや将来の期待値を断定するものではありません。${p.games<4?'参加回数が少ないため、数値の評価は控えめにしています。':''}</p>
   </section>`;
 }
@@ -988,6 +1125,15 @@ function renderPlayerDetail(name){
     </div>
   </div>`).join("");
   document.getElementById("playerMonthCards").innerHTML = monthCards;
+  document.getElementById('showOnStatsMap')?.addEventListener('click',()=>{
+    document.getElementById('statFocus').value=p.player;
+    if(document.getElementById('statRival').value===p.player)document.getElementById('statRival').value='';
+    const tab=document.querySelector('.tab[data-tab="stats"]');
+    document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b===tab));
+    document.querySelectorAll('.section').forEach(sec=>sec.classList.toggle('active',sec.id==='stats'));
+    renderStatsAll();
+    requestAnimationFrame(()=>{tab.scrollIntoView({block:'nearest',inline:'center'});document.getElementById('stats').scrollIntoView({behavior:'smooth',block:'start'});ensureHorizontalControls();});
+  });
   requestAnimationFrame(ensureHorizontalControls);
 }
 
@@ -1031,6 +1177,7 @@ function setup(){
       document.querySelectorAll(".section").forEach(s=>s.classList.remove("active"));
       btn.classList.add("active");
       document.getElementById(btn.dataset.tab).classList.add("active");
+      if(btn.dataset.tab==="stats")requestAnimationFrame(renderStatsScatter);
       requestAnimationFrame(ensureHorizontalControls);
     });
   });
@@ -1053,8 +1200,242 @@ function setup(){
   renderMonthly();
   renderTop8();
   renderPlayerDetail(players.sort((a,b)=>b.total-a.total)[0]?.player);
+  setupStats();
   requestAnimationFrame(ensureHorizontalControls);
 }
+
+// 5th tab: interactive statistical laboratory.
+// All stats derive from original monthly records. Sample SD (n-1); n=1 => undefined.
+const statMetricDefs = {
+  sd:       {label:'標準偏差', short:'ばらつき', minN:2},
+  avg:      {label:'平均差枚数', short:'平均', minN:1},
+  median:   {label:'中央値', short:'中央値', minN:1},
+  top8Rate: {label:'TOP8率', short:'TOP8率', minN:1, rate:true},
+  plusRate: {label:'プラス率', short:'プラス率', minN:1, rate:true},
+  total:    {label:'累積差枚数', short:'累積', minN:1},
+  games:    {label:'参加回数', short:'参加回数', minN:1, count:true}
+};
+const statsCache = new Map();
+function getStat(p) {
+  if(!statsCache.has(p.player)){
+    const a = analyzePlayer(p);
+    statsCache.set(p.player,{
+      ...p,median:a.median,sd:a.sd,plusRate:a.plusRate,positives:a.positives,
+      feature:a.title,comment:a.intro
+    });
+  }
+  return statsCache.get(p.player);
+}
+function metricValue(p,key){ const n=getStat(p)[key]; return typeof n==='number' && Number.isFinite(n) ? n : null; }
+function formatStat(v,key,short=false){
+  if(v===null || v===undefined || !Number.isFinite(v)) return '未算出';
+  if(statMetricDefs[key].rate) return (v*100).toFixed(1)+'%';
+  if(statMetricDefs[key].count) return fmt.format(v)+'回';
+  if(key==='sd') return fmt.format(Math.round(v))+'枚';
+  const num = Math.round(v);
+  return `${signed(num)}枚`;
+}
+function axisNumber(v,k){
+  if(statMetricDefs[k].rate) return Math.round(v*100)+'%';
+  if(statMetricDefs[k].count) return String(Math.round(v));
+  if(Math.abs(v)>=1000){return (v/1000).toFixed(Math.abs(v)>=10000 ? 0:1).replace(/\.0$/,'')+'k';}
+  return String(Math.round(v));
+}
+function statsEscape(str){return String(str).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function displaySet(){
+  const min = Number(document.getElementById('statMin').value);
+  const f = document.getElementById('statFocus').value;
+  const r = document.getElementById('statRival').value;
+  // Always keep the requested people visible even if a min-games filter excludes them.
+  return players.map(getStat).filter(p=>p.games>=min || p.player===f || p.player===r);
+}
+function openStatsProfile(name){
+  renderPlayerDetail(name);
+  const tab=document.querySelector('.tab[data-tab="players"]');
+  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('active',t===tab));
+  document.querySelectorAll('.section').forEach(s=>s.classList.toggle('active',s.id==='players'));
+  window.scrollTo({top:document.getElementById('players').getBoundingClientRect().top+window.scrollY-135,behavior:'smooth'});
+  requestAnimationFrame(ensureHorizontalControls);
+}
+function renderStatsScatter(){
+  const xk=document.getElementById('statX').value;
+  const yk=document.getElementById('statY').value;
+  const focus=document.getElementById('statFocus').value;
+  const rival=document.getElementById('statRival').value;
+  const minN=Number(document.getElementById('statMin').value);
+  const eligible=displaySet().filter(p=>metricValue(p,xk)!==null && metricValue(p,yk)!==null);
+  const container=document.getElementById('statsScatter');
+  const W=Math.max(310,Math.round(container.getBoundingClientRect().width||760));
+  const mobile=W<540;
+  const H=mobile?376:420;
+  const L=mobile?53:74,R=mobile?17:27,T=mobile?25:28,B=mobile?59:62;
+  const plotW=W-L-R, plotH=H-T-B;
+  if(!eligible.length){container.innerHTML='<p class="muted" style="padding:30px">現在の条件では表示できるデータがありません。</p>';return;}
+  const xs=eligible.map(p=>metricValue(p,xk)),ys=eligible.map(p=>metricValue(p,yk));
+  let xLo=Math.min(...xs),xHi=Math.max(...xs),yLo=Math.min(...ys),yHi=Math.max(...ys);
+  if(xk==='sd')xLo=0;
+  if(yk==='avg' || yk==='total' || yk==='median') {yLo=Math.min(0,yLo); yHi=Math.max(0,yHi);}
+  if(xLo===xHi){xLo-=Math.max(1,Math.abs(xLo)*.2);xHi+=Math.max(1,Math.abs(xHi)*.2);}
+  if(yLo===yHi){yLo-=Math.max(1,Math.abs(yLo)*.2);yHi+=Math.max(1,Math.abs(yHi)*.2);}
+  let xp=(xHi-xLo)*.08,yp=(yHi-yLo)*.10;
+  if(xk==='sd')xHi+=xp; else {xLo-=xp;xHi+=xp;}
+  yLo-=yp;yHi+=yp;
+  if(xk==='sd')xLo=0;
+  const sx=v=>L+(v-xLo)/(xHi-xLo)*plotW;
+  const sy=v=>T+(yHi-v)/(yHi-yLo)*plotH;
+  const xTicks=Array.from({length:5},(_,i)=>xLo+(xHi-xLo)*i/4);
+  const yTicks=Array.from({length:5},(_,i)=>yLo+(yHi-yLo)*i/4);
+  let parts=[];
+  parts.push(`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${statsEscape(statMetricDefs[xk].label)}を横軸、${statsEscape(statMetricDefs[yk].label)}を縦軸とした散布図。各点をタップして注目プレイヤーを選択できます" xmlns="http://www.w3.org/2000/svg">`);
+  // Light quadrants: above/below zero mean, larger/smaller variability (only on the primary map).
+  if(xk==='sd'&&yk==='avg'){
+    const midSd=eligible.map(p=>p.sd).sort((a,b)=>a-b)[Math.floor(eligible.length/2)];
+    const ix=sx(midSd), iz=sy(0);
+    parts.push(`<rect x="${L}" y="${T}" width="${Math.max(0,ix-L)}" height="${Math.max(0,iz-T)}" fill="#eaf8f1"/>`);
+    parts.push(`<rect x="${ix}" y="${T}" width="${Math.max(0,W-R-ix)}" height="${Math.max(0,iz-T)}" fill="#eaf2ff"/>`);
+    parts.push(`<rect x="${L}" y="${iz}" width="${Math.max(0,ix-L)}" height="${Math.max(0,H-B-iz)}" fill="#f6f8fb"/>`);
+    parts.push(`<rect x="${ix}" y="${iz}" width="${Math.max(0,W-R-ix)}" height="${Math.max(0,H-B-iz)}" fill="#fff8ef"/>`);
+    parts.push(`<line x1="${ix}" y1="${T}" x2="${ix}" y2="${H-B}" stroke="#99a5b7" stroke-dasharray="5 4" opacity=".8"/>`);
+    parts.push(`<text x="${Math.max(L+4,Math.min(ix+5,W-R-80))}" y="${T+14}" fill="#7e8b9e" font-size="${mobile?9:11}">ばらつき中央値</text>`);
+  }
+  for(const val of yTicks){const y=sy(val);parts.push(`<line x1="${L}" x2="${W-R}" y1="${y.toFixed(1)}" y2="${y.toFixed(1)}" stroke="#d6dfeb" stroke-width=".8" opacity=".8"/>`);parts.push(`<text x="${L-7}" y="${(y+4).toFixed(1)}" text-anchor="end" font-size="${mobile?10:12}" fill="#64748b">${axisNumber(val,yk)}</text>`);}
+  for(const val of xTicks){const x=sx(val);parts.push(`<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${T}" y2="${H-B}" stroke="#d6dfeb" stroke-width=".8" opacity=".55"/>`);parts.push(`<text x="${x.toFixed(1)}" y="${H-B+19}" text-anchor="middle" font-size="${mobile?10:12}" fill="#64748b">${axisNumber(val,xk)}</text>`);}
+  parts.push(`<rect x="${L}" y="${T}" width="${plotW}" height="${plotH}" fill="none" stroke="#bdccdc" stroke-width="1"/>`);
+  if(yLo<0&&yHi>0) parts.push(`<line x1="${L}" y1="${sy(0)}" x2="${W-R}" y2="${sy(0)}" stroke="#8fa0b4" stroke-dasharray="5 4" stroke-width="1.5"/>`);
+  parts.push(`<text x="${L+plotW/2}" y="${H-8}" fill="#44566e" font-size="${mobile?12:14}" font-weight="800" text-anchor="middle">${statsEscape(statMetricDefs[xk].label)} →</text>`);
+  parts.push(`<text x="15" y="${T+plotH/2}" fill="#44566e" font-size="${mobile?12:14}" font-weight="800" text-anchor="middle" transform="rotate(-90 15 ${T+plotH/2})">${statsEscape(statMetricDefs[yk].label)} →</text>`);
+  const ordered=[...eligible].sort((a,b)=>(a.player===focus?2:a.player===rival?1:0)-(b.player===focus?2:b.player===rival?1:0));
+  for(const p of ordered){
+    const x=sx(metricValue(p,xk)),y=sy(metricValue(p,yk));
+    const isF=p.player===focus,isR=p.player===rival;
+    const clr=isF?'#0b84ff':isR?'#ed9636':'#91a3b9';
+    const rad=isF?8.6:isR?8:mobile?5.3:6;
+    parts.push(`<circle class="stat-dot" data-stat-player="${statsEscape(p.player)}" tabindex="0" role="button" aria-label="${statsEscape(p.player)}、${statsEscape(statMetricDefs[xk].label)} ${formatStat(metricValue(p,xk),xk)}、${statsEscape(statMetricDefs[yk].label)} ${formatStat(metricValue(p,yk),yk)}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${rad}" fill="${clr}" fill-opacity="${isF||isR?'1':'.76'}" stroke="${isF||isR?'#fff':'#fff'}" stroke-width="${isF||isR?'2.5':'1.2'}"><title>${statsEscape(p.player)}：${formatStat(metricValue(p,xk),xk)} / ${formatStat(metricValue(p,yk),yk)}</title></circle>`);
+    if(isF||isR){const align=x>W-R-84?'end':'start';const tx=x+(align==='end'?-9:9);const ly=y<37?y+22:y-13;
+      parts.push(`<text x="${tx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="${align}" font-size="${mobile?12:13}" font-weight="900" stroke="#fff" stroke-width="4" paint-order="stroke" fill="${isF?'#0760bd':'#ab5d11'}">${statsEscape(p.player)}</text>`);
+    }
+  }
+  parts.push('</svg>');
+  container.innerHTML=parts.join('');
+  document.getElementById('statsCount').textContent=`表示 ${eligible.length}人 / 全${players.length}人`;
+  const tool=document.getElementById('statsTooltip');
+  container.querySelectorAll('.stat-dot').forEach(dot=>{
+    const name=dot.dataset.statPlayer;
+    const p=players.find(q=>q.player===name);
+    dot.addEventListener('click',()=>{
+      const s=document.getElementById('statFocus');s.value=name;
+      if(document.getElementById('statRival').value===name)document.getElementById('statRival').value='';
+      renderStatsAll();
+    });
+    dot.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();dot.click();}});
+    dot.addEventListener('pointerenter',ev=>{
+      if(ev.pointerType==='touch')return;
+      tool.innerHTML=`<strong>${statsEscape(name)}</strong><div>${statsEscape(statMetricDefs[xk].label)}：${formatStat(metricValue(p,xk),xk)}</div><div>${statsEscape(statMetricDefs[yk].label)}：${formatStat(metricValue(p,yk),yk)}</div>`;
+      tool.style.display='block';tool.setAttribute('aria-hidden','false');
+    });
+    dot.addEventListener('pointermove',ev=>{const rect=document.getElementById('statsPlotWrap').getBoundingClientRect();tool.style.left=Math.max(5,Math.min(rect.width-190,ev.clientX-rect.left+12))+'px';tool.style.top=Math.max(5,ev.clientY-rect.top-75)+'px';});
+    dot.addEventListener('pointerleave',()=>{tool.style.display='none';tool.setAttribute('aria-hidden','true');});
+  });
+  const extra=displaySet().filter(p=>p.games<minN).length;
+  document.getElementById('statsScatterNote').textContent=`※参加${minN}回以上を基本表示${extra?'（選択中の'+extra+'名は参加回数にかかわらず表示）':''}。`+(xk==='sd'||yk==='sd'?'参加1回の人は標準偏差を算出できないためマップには表示しません。':'')+'点の位置は過去の実績であり、将来の期待値やプレイ技術の評価ではありません。';
+}
+function renderStatsInsight(){
+  const name=document.getElementById('statFocus').value;
+  const p=players.find(q=>q.player===name);
+  if(!p) return;
+  const s=getStat(p);
+  const base=players.map(getStat).filter(t=>t.games>=3 && t.sd!==null);
+  const sdSorted=[...base].sort((a,b)=>a.sd-b.sd);
+  const sdMid=sdSorted[Math.floor(sdSorted.length/2)]?.sd??null;
+  const sdRank=[...base].sort((a,b)=>b.sd-a.sd).findIndex(q=>q.player===p.player)+1;
+  let variability=s.sd===null?'参加1回のため未算出':`標準偏差 ${fmt.format(Math.round(s.sd))}枚`;
+  if(s.games>=3 && sdMid!==null){
+    const level=s.sd>sdMid*1.2?'変動が大きめ':s.sd<sdMid*.8?'変動が小さめ':'全体の中央値に近い';
+    variability+=` / ${level}（参加3回以上${base.length}名の標準偏差中央値：${fmt.format(Math.round(sdMid))}枚）`;
+  }
+  document.getElementById('statsInsight').innerHTML=`
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><h3>🔎 注目中：${statsEscape(p.player)}</h3><button class="stats-open-profile" type="button" id="statOpenProfile">個人ページを見る →</button></div>
+    <p class="insight-main"><strong>${statsEscape(s.feature)}</strong> — ${statsEscape(s.comment)}</p>
+    <div class="insight-grid">
+      <div class="insight-chip"><small>平均差枚数</small><strong>${formatStat(p.avg,'avg')}</strong></div>
+      <div class="insight-chip"><small>標準偏差（ばらつき）</small><strong>${s.sd===null?'未算出':formatStat(s.sd,'sd')}</strong></div>
+      <div class="insight-chip"><small>TOP8率</small><strong>${formatStat(p.top8Rate,'top8Rate')}</strong></div>
+      <div class="insight-chip"><small>参加回数</small><strong>${formatStat(p.games,'games')}</strong></div>
+    </div><p class="stats-footnote">${variability}。標準偏差は「成績がどれほど上下するか」を表すもので、数値が大きいほど強いわけではありません。${s.games<3?'参加回数が少ないため、他の人との統計比較は控えめに見てください。':''}</p>`;
+  document.getElementById('statOpenProfile').addEventListener('click',()=>openStatsProfile(p.player));
+}
+function renderStatsCompare(){
+  const names=[document.getElementById('statFocus').value,document.getElementById('statRival').value].filter(Boolean);
+  const selected=[...new Set(names)].map(n=>players.find(p=>p.player===n)).filter(Boolean);
+  const cols=selected.map((p,i)=>{
+    const a=getStat(p);
+    const fields=[['累積差枚数',formatStat(p.total,'total')],['平均差枚数',formatStat(p.avg,'avg')],['中央値',formatStat(a.median,'median')],['標準偏差',formatStat(a.sd,'sd')],['プラス率',formatStat(a.plusRate,'plusRate')],['TOP8率',formatStat(p.top8Rate,'top8Rate')],['TOP3回数',p.top3+'回']];
+    return `<div class="stats-person"><div class="stats-person-title"><div><h3><span class="mini-dot ${i?'rival-dot':'focus-dot'}"></span>${statsEscape(p.player)}</h3><div class="stats-person-detail">${p.games}回参加</div></div></div><table><tbody>${fields.map(([k,v])=>`<tr><td>${k}</td><td>${v}</td></tr>`).join('')}</tbody></table></div>`;
+  });
+  document.getElementById('statsCompare').innerHTML=`<div class="stats-comparison-grid" style="grid-template-columns:${selected.length===1?'1fr':'repeat(2,minmax(0,1fr))'}">${cols.join('')}</div>${selected.length<2?'<p class="stats-footnote">もう1人選ぶと2人の成績が並びます。</p>':''}`;
+  renderStatsCompareChart(selected);
+}
+function renderStatsCompareChart(selected){
+  const target=document.getElementById('statsCompareChart');
+  if(!selected.length){target.textContent='プレイヤーを選んでください';return;}
+  const W=770,H=274,L=68,R=20,T=24,B=45;
+  const series=selected.map(p=>({p,vals:cumulativeSeries(p.player).map(d=>d.value)}));
+  const all=series.flatMap(d=>d.vals);
+  let lo=Math.min(0,...all),hi=Math.max(0,...all);if(lo===hi){lo-=1;hi+=1;}
+  const m=(hi-lo)*.12;lo-=m;hi+=m;
+  const xx=i=>L+i/(months.length-1)* (W-L-R);
+  const yy=v=>T+(hi-v)/(hi-lo)*(H-T-B);
+  const colors=['#0b84ff','#ef9639'];
+  const g=[`<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${statsEscape(selected.map(p=>p.player).join('と'))}の累積差枚数の推移">`];
+  for(let i=0;i<=4;i++){const v=lo+(hi-lo)*i/4,y=yy(v);g.push(`<line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" stroke="#dfe7f2"/><text x="${L-9}" y="${y+5}" text-anchor="end" font-size="13" fill="#64748b">${axisNumber(v,'total')}</text>`);}
+  if(lo<0&&hi>0)g.push(`<line x1="${L}" y1="${yy(0)}" x2="${W-R}" y2="${yy(0)}" stroke="#94a3b8" stroke-dasharray="6 4"/>`);
+  months.forEach((ym,i)=>g.push(`<text x="${xx(i)}" y="${H-10}" text-anchor="middle" font-size="14" fill="#637184">${Number(ym.slice(-2))}月</text>`));
+  for(let j=0;j<series.length;j++){
+    const v=series[j].vals,clr=colors[j];
+    g.push(`<polyline fill="none" stroke="${clr}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" points="${v.map((n,i)=>xx(i)+','+yy(n)).join(' ')}"/>`);
+    v.forEach((n,i)=>g.push(`<circle cx="${xx(i)}" cy="${yy(n)}" r="4.5" fill="${clr}" stroke="white" stroke-width="1.5"><title>${statsEscape(series[j].p.player)} ${Number(months[i].slice(-2))}月: ${signed(n)}枚</title></circle>`));
+  }
+  g.push('</svg>');
+  target.innerHTML=g.join('')+`<div class="legend-row">${series.map((d,i)=>`<span><span class="mini-dot" style="background:${colors[i]}"></span>${statsEscape(d.p.player)}</span>`).join('')}</div>`;
+}
+function renderStatsRanking(){
+  const key=document.getElementById('statRankMetric').value,minN=Number(document.getElementById('statMin').value);
+  const arr=players.filter(p=>p.games>=minN && metricValue(p,key)!==null).sort((a,b)=>metricValue(b,key)-metricValue(a,key)||b.games-a.games||a.player.localeCompare(b.player,'ja'));
+  table('statsRankTable',['順位','プレイヤー',statMetricDefs[key].label,'参加','平均差枚数','TOP8率'],arr.map((p,i)=>`<tr>
+    <td>${rankBadge(i+1)}</td><td><button class="stat-player-link" data-open-stat="${statsEscape(p.player)}" type="button">${statsEscape(p.player)}</button></td>
+    <td><strong>${formatStat(metricValue(p,key),key)}</strong></td><td>${p.games}回</td>
+    <td class="${clsDiff(p.avg)}">${formatStat(p.avg,'avg')}</td><td>${pct(p.top8Rate)}</td></tr>`));
+  document.querySelectorAll('[data-open-stat]').forEach(el=>el.addEventListener('click',()=>{
+    document.getElementById('statFocus').value=el.dataset.openStat;
+    if(document.getElementById('statRival').value===el.dataset.openStat)document.getElementById('statRival').value='';
+    renderStatsAll();document.getElementById('statsScatter').scrollIntoView({behavior:'smooth',block:'center'});
+  }));
+  requestAnimationFrame(ensureHorizontalControls);
+}
+function renderStatsAll(){renderStatsScatter();renderStatsInsight();renderStatsCompare();renderStatsRanking();}
+function setupStats(){
+  const names=players.map(p=>p.player).sort((a,b)=>a.localeCompare(b,'ja'));
+  document.getElementById('statFocus').innerHTML=names.map(n=>`<option value="${statsEscape(n)}">${statsEscape(n)}</option>`).join('');
+  document.getElementById('statRival').innerHTML='<option value="">比較相手を選ばない</option>'+names.map(n=>`<option value="${statsEscape(n)}">${statsEscape(n)}</option>`).join('');
+  document.getElementById('statFocus').value=players.some(p=>p.player==='かーりー')?'かーりー':players[0]?.player;
+  document.getElementById('statRival').value=players.some(p=>p.player==='ミドリ')?'ミドリ':'';
+  ['statX','statY','statMin','statRankMetric','statFocus','statRival'].forEach(id=>document.getElementById(id).addEventListener('change',()=>{
+    if(id==='statFocus' && document.getElementById('statRival').value===document.getElementById('statFocus').value)document.getElementById('statRival').value='';
+    if(id==='statRival' && document.getElementById('statFocus').value===document.getElementById('statRival').value)document.getElementById('statRival').value='';
+    renderStatsAll();
+  }));
+  // ResizeObserver ensures correct viewBox dimensions after showing the hidden tab.
+  if(typeof ResizeObserver!=='undefined'){
+    let lastW=0;
+    new ResizeObserver(entries=>{
+      if(!document.getElementById('stats').classList.contains('active'))return;
+      const w=Math.round(document.getElementById('statsScatter').getBoundingClientRect().width);
+      if(Math.abs(w-lastW)>3){lastW=w;renderStatsScatter();}
+    }).observe(document.getElementById('statsScatter'));
+  }
+  renderStatsAll();
+}
+
 setup();
 </script>
 <!-- updated: 2026-08 data added -->
